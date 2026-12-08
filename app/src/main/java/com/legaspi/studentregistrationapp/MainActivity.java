@@ -17,6 +17,7 @@ public class MainActivity extends AppCompatActivity {
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_main);
 
+
         Intent intent = new Intent(
                 MainActivity.this,
                 ProfileActivity.class
